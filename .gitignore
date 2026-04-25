@@ -1,0 +1,52 @@
+# 환경변수 (절대 커밋 금지)
+.env
+.env.local
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# 음원 파일 (저작권)
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+
+# 결과 영상/이미지 (대용량 + 프로젝트별)
+*.mp4
+*.mov
+*.mkv
+*.webm
+/output/
+/clips/
+/images/
+/images_*/
+/storyboard/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+.factory/
+.kiro/
+
+# Claude Code
+.claude/settings.local.json
+.bkit/
+
+# 로그
+*.log
+logs/
